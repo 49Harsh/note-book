@@ -172,21 +172,5 @@ export const useTheme = () => {
   };
 };
 
-/**
- * Theme provider context (optional, for advanced use cases)
- * This can be used to provide theme context to the entire app
- */
-export const ThemeContext = (() => {
-  if (typeof React !== 'undefined' && React.createContext) {
-    return React.createContext({
-      theme: THEMES.LIGHT,
-      isDarkMode: false,
-      toggleTheme: () => {},
-      setTheme: () => {},
-      resetToSystemTheme: () => {}
-    });
-  }
-  return null;
-})();
 
 export default useTheme;

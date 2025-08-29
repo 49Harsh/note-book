@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import './App.css';
 import Header from './components/Header';
 import NoteCard from './components/NoteCard';
-import ErrorBoundary from './components/ErrorBoundary';
 import { useNotes } from './hooks/useNotes';
 import { useTheme } from './hooks/useTheme';
 import { getRandomQuote } from './utils/quote';
@@ -25,7 +24,7 @@ function App() {
   const [selectedNote, setSelectedNote] = useState(null);
   const [showEditor, setShowEditor] = useState(false);
   const [quote, setQuote] = useState(null);
-  const [quoteLoading, setQuoteLoading] = useState(false);
+  const [, setQuoteLoading] = useState(false);
 
   // Load quote on app start
   useEffect(() => {

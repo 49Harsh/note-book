@@ -259,9 +259,11 @@ export const getQuoteCacheInfo = () => {
   }
 };
 
-export default {
+const quoteUtils = {
   getRandomQuote,
   getFallbackQuote,
   clearQuoteCache,
   getQuoteCacheInfo
 };
+
+export default quoteUtils;
