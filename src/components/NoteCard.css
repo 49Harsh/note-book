@@ -1,0 +1,120 @@
+/**
+ * NoteCard Component Styles
+ */
+
+.note-card {
+  background: var(--note-card-bg);
+  border: 1px solid var(--note-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--note-card-padding);
+  transition: all var(--transition-normal);
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+}
+
+.note-card:hover {
+  box-shadow: var(--note-card-hover-shadow);
+  transform: translateY(-2px);
+}
+
+.note-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-4);
+}
+
+.note-card__title {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  margin: 0;
+  flex: 1;
+  line-height: var(--leading-tight);
+}
+
+.note-card__actions {
+  display: flex;
+  gap: var(--spacing-2);
+  opacity: 0;
+  transition: opacity var(--transition-fast);
+}
+
+.note-card__actions--visible {
+  opacity: 1;
+}
+
+.note-card__action {
+  background: var(--color-bg-tertiary);
+  border: none;
+  border-radius: var(--radius-base);
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+}
+
+.note-card__action:hover {
+  background: var(--color-bg-secondary);
+  transform: scale(1.1);
+}
+
+.note-card__content {
+  margin-bottom: var(--spacing-4);
+}
+
+.note-card__preview {
+  color: var(--color-text-secondary);
+  line-height: var(--leading-relaxed);
+  margin: 0;
+}
+
+.note-card__footer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.note-card__meta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.note-card__date {
+  font-weight: var(--font-medium);
+}
+
+.note-card__empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-8);
+  text-align: center;
+  opacity: 0.7;
+}
+
+.empty-icon {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--spacing-2);
+}
+
+.empty-text {
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.search-highlight {
+  background-color: var(--color-warning-bg);
+  color: var(--color-warning);
+  padding: 1px 2px;
+  border-radius: 2px;
+  font-weight: var(--font-medium);
+}
