@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import './App.css';
 import Header from './components/Header';
 import NoteCard from './components/NoteCard';
+import ErrorBoundary from './components/ErrorBoundary';
 import { useNotes } from './hooks/useNotes';
 import { useTheme } from './hooks/useTheme';
 import { getRandomQuote } from './utils/quote';
